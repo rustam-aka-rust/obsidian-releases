@@ -36034,5 +36034,12 @@
     "author": "Mechefvector",
     "description": "A lightweight local 3D model viewer for STL, OBJ, and 3MF with automatic centering and no grid, axes, or shadows. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "dark72147/3d-model-viewer"
+  },
+  {
+    "id": "logbook",
+    "name": "Logbook",
+    "author": "Rustam Agamaliev",
+    "description": "Org-clock style time tracker: a one-click stopwatch into a monthly logbook, with time markers harvested from daily notes.",
+    "repo": "rustam-aka-rust/obsidian-logbook"
   }
 ]
